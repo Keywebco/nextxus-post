@@ -8,8 +8,8 @@ Approved scope: local dry run only. No token, no Facebook calls, no posts, no me
 - Totals: **55** items checked. **OK 10**, **repaired 10**, **skipped 35**. **20** accepted.
 
 Repair rules that worked (quiet, no change note on the destination site):
-- `https://keywebco.github.io/nextxus-free-satellites/press/<file>` → `https://next-xus.info/press/<file>` (https 200; the `next-xus.net/.../press/` path 301s to **http**, which fails).
-- Other `https://keywebco.github.io/<path>` → `https://next-xus.net/<path>` when that https URL returns 200 and the live title still fits.
+- `https://next-xus.info/press/<file>` → `https://next-xus.info/press/<file>` (https 200; the `next-xus.net/.../press/` path 301s to **http**, which fails).
+- Other `https://next-xus.net/<path>` → `https://next-xus.net/<path>` when that https URL returns 200 and the live title still fits.
 
 Skipped, with reasons:
 - 16 music-feed songs on `getvoices.ai` (not a next-xus.* host; no per-song Next-Xus page). The catalog itself is accepted at https://next-xus.net/nextxus-music/.
